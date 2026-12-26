@@ -9,16 +9,20 @@ Checks, in order:
   2. Every local src=/href= target exists on disk (catches PDFs linked but never copied).
   3. publications.html invariants: one links block per entry, no empty entries,
      every entry carries an abstract, figureless entries carry .pub-item-nofigure.
-  4. people.html invariants: every person card has a photo that exists.
+  4. people.html invariants: every person card has a photo or matching initials.
   5. Zoomable figures: any img[data-full] points at a file that exists, and
      every figure inside .pub-image / .pillar-media is zoomable.
+  6. Canonical addresses, internal navigation, robots.txt and the sitemap agree.
 """
 import os
 import re
 import sys
 from html.parser import HTMLParser
+from pathlib import Path
+from xml.etree import ElementTree
 
-PAGES = ["index.html", "research.html", "people.html", "publications.html"]
+PAGES = sorted(p.name for p in Path(".").glob("*.html"))
+ORIGIN = "https://compaglab.github.io/"
 VOID = {"meta", "link", "img", "br", "hr", "input", "source", "area",
         "base", "col", "embed", "param", "track", "wbr"}
 
@@ -61,7 +65,7 @@ def check_balance_and_assets():
             fail(f"{page}: {err}")
         for tag, pos in parser.stack:
             fail(f"{page}: <{tag}> opened at {pos} never closed")
-        for url in re.findall(r'(?:src|href|data-full)="([^"]+)"', html):
+        for url in re.findall(r'(?:src|href|poster|data-full)="([^"]+)"', html):
             if url.startswith(("http://", "https://", "#", "mailto:", "data:")):
                 continue
             if not os.path.exists(url.split("#")[0]):
@@ -76,7 +80,7 @@ def articles(html, cls):
 
 
 def title_of(body, tag="h3"):
-    m = re.search(rf"<{tag}>(.*?)</{tag}>", body, re.S)
+    m = re.search(rf"<{tag}(?:\s[^>]*)?>(.*?)</{tag}>", body, re.S)
     return re.sub(r"\s+", " ", m.group(1)).strip() if m else "(untitled)"
 
 
@@ -131,14 +135,47 @@ def check_people():
     cards = articles(html, "person-card")
     print(f"  {len(cards)} person cards")
     for body in cards:
-        name = title_of(body, "h3") if "<h3>" in body else title_of(body, "h2")
+        name = title_of(body, "h3") if "<h3" in body else title_of(body, "h2")
+        if name == "(untitled)":
+            fail("people: missing member name")
         if "person-role" not in body:
             fail(f"people: missing .person-role for {name!r}")
-        img = re.search(r'<img src="([^"]+)"', body)
+        img = re.search(r'<img\b[^>]*?\bsrc="([^"]+)"', body)
         if not img:
-            fail(f"people: no photo for {name!r}")
+            initials = "".join(part[0] for part in name.split())
+            if f'<span class="initials" aria-hidden="true">{initials}</span>' not in body:
+                fail(f"people: no photo or matching initials for {name!r}")
         elif not os.path.exists(img.group(1)):
             fail(f"people: photo missing on disk for {name!r}: {img.group(1)}")
+
+
+def check_discovery():
+    """Every page has one preferred address reachable from a regular HTML link."""
+    urls = set()
+    links = {}
+    for page in PAGES:
+        html = Path(page).read_text(encoding="utf-8")
+        url = ORIGIN + ("" if page == "index.html" else page)
+        urls.add(url)
+        if re.findall(r'<link rel="canonical" href="([^"]+)"', html) != [url]:
+            fail(f"{page}: expected canonical URL {url}")
+        links[page] = set(re.findall(r'<a\s[^>]*href="([a-z0-9-]+\.html)(?:#[^"]+)?"', html))
+    seen = set()
+    pending = {"index.html"}
+    while pending:
+        page = pending.pop()
+        seen.add(page)
+        pending.update(links.get(page, set()) - seen)
+    if set(PAGES) - seen:
+        fail(f"unreachable from index.html: {sorted(set(PAGES) - seen)}")
+
+    sitemap = ElementTree.parse("sitemap.xml")
+    locations = [node.text for node in sitemap.findall("{*}url/{*}loc")]
+    if sorted(locations) != sorted(urls):
+        fail("sitemap.xml must list each canonical page exactly once")
+    if f"Sitemap: {ORIGIN}sitemap.xml" not in Path("robots.txt").read_text().splitlines():
+        fail("robots.txt is missing the sitemap")
+    print(f"discovery: {len(seen)} pages linked, {len(locations)} sitemap entries")
 
 
 def main():
@@ -148,6 +185,7 @@ def main():
     check_publications()
     check_zoomable()
     check_people()
+    check_discovery()
     print()
     if failures:
         print(f"{len(failures)} problem(s) found")

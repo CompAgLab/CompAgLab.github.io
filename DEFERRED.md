@@ -8,6 +8,27 @@ Review this when new papers, figures, or artwork land.
 
 ---
 
+## Earlier homepage question
+
+The December 2026 draft leads with the question of how a base-pair edit
+affects a crop across environments. Restore this passage in `index.html`
+if the lab returns to a broader introduction about computation in agriculture.
+
+```html
+          <p>
+            We explore how computation can advance agricultural questions and
+            real-world impact.
+          </p>
+          <p>
+            <strong>A simple question guides the lab:</strong><br />
+            <em>
+              where can computation, modeling, and data accelerate
+              discovery—and unlock the full potential of plant biology—to
+              design crops for rapidly changing global conditions?
+            </em>
+          </p>
+```
+
 ## Research pillar: "Loss Functions for Ag"
 
 **Removed** 2026-09-12 from `research.html`. The writing is good and the theme is

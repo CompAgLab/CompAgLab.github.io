@@ -1,37 +1,168 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Publications | CompAgLab</title>
+    <meta name="color-scheme" content="light dark" />
+    <title>Publications | Computational Agriculture Lab at UGA</title>
+    <meta
+      name="description"
+      content="Browse publications by Ethan Pickering and collaborators on genomic prediction, plant biology and machine learning. Find papers, preprints, figures and code."
+    />
+    <link rel="canonical" href="https://compaglab.github.io/publications.html" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="Publications | Computational Agriculture Lab at UGA" />
+    <meta
+      property="og:description"
+      content="Browse publications by Ethan Pickering and collaborators on genomic prediction, plant biology and machine learning. Find papers, preprints, figures and code."
+    />
+    <meta property="og:url" content="https://compaglab.github.io/publications.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://compaglab.github.io/images/hero/corn-sunset-poster.jpg" />
+    <script src="site.js" defer=""></script>
+    <script src="lightbox.js" defer=""></script>
   </head>
-  <body class="page-publications">
-    <header class="site-header">
-      <nav aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="people.html">People</a></li>
-          <li><a href="publications.html" aria-current="page">Publications</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
-      <div class="content-panel">
-        <h1>Publications</h1>
-        <p>A full list of lab publications, newest first.</p>
-<section class="pub-year">
+  <body>
+    <div class="shell">
+      <div class="ca">
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="head">
+          <a href="index.html" class="brand route" aria-label="CompAgLab home">
+            <svg viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+              <path
+                d="M17 21C6 21 2 13 2 4c10 0 15 5 15 17ZM19 16C19 6 25 2 34 2c0 8-5 14-15 14ZM19 23c4-5 9-6 15-6-1 4-3 8-7 11Z"
+              ></path>
+              <path
+                d="M3 22q12 0 22 9M3 28q8 0 14 6M18 28V13"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+              ></path></svg
+            >CompAgLab
+          </a>
+          <nav id="primary" class="links" aria-label="Lab">
+            <a href="research.html" class="route">Research</a><a href="people.html" class="route">People</a
+            ><a href="publications.html" class="route" aria-current="page">Publications</a>
+          </nav>
+          <a href="join.html" class="join route">Join the lab <span class="arrow" aria-hidden="true">↗</span></a>
+          <button type="button" class="menu" aria-controls="primary" aria-expanded="false" aria-label="Menu">
+            <svg width="23" height="18" viewBox="0 0 23 18" aria-hidden="true">
+              <path d="M1 5h21M1 13h21" stroke="currentColor" stroke-width="1.7"></path>
+            </svg>
+          </button>
+        </header>
+        <main id="main" tabindex="-1" class="inner">
+          <a href="index.html" class="back route">← Home</a>
+          <div class="eyebrow">Publications</div>
+          <h1>Plant science in 2026</h1>
+          <a href="gbreed.html" class="news route"
+            ><span class="question"
+              >GBreed: a web application for intuitive, interactive and efficient genomic predictive breeding</span
+            ><span class="journal">Plant Methods</span><span class="arrow" aria-hidden="true">↗</span></a
+          ><a href="federated-learning.html" class="news route"
+            ><span class="question">Federated failure learning for plant breeding</span
+            ><span class="journal">Trends in Plant Science</span><span class="arrow" aria-hidden="true">↗</span></a
+          ><a href="foundation-models.html" class="news route"
+            ><span class="question"
+              >Large language and foundation models in predictive plant breeding: Capabilities, evidence, and
+              challenges</span
+            ><span class="journal">Molecular Plant</span><span class="arrow" aria-hidden="true">↗</span></a
+          ><a href="plant-phenomics.html" class="news route"
+            ><span class="question">Plant Phenomics—the unrecognized rise of a scientific discipline</span
+            ><span class="journal">Trends in Plant Science</span><span class="arrow" aria-hidden="true">↗</span></a
+          ><a href="binns.html" class="news route"
+            ><span class="question"
+              >Biology-informed neural networks learn nonlinear representations from omics data to improve genomic
+              prediction and biological discovery</span
+            ><span class="journal">The Plant Journal</span><span class="arrow" aria-hidden="true">↗</span></a
+          ><a href="peagent.html" class="news route"
+            ><span class="question"
+              >Sequence-based modeling of plant epigenomes reveals cell-type-specific cis-regulatory grammar</span
+            ><span class="journal">bioRxiv · Preprint</span><span class="arrow" aria-hidden="true">↗</span></a
+          ><a href="cascade.html" class="news route"
+            ><span class="question"
+              >CASCADE recovers promoter-associated regulatory motifs from cell-type-resolved DNA language-model
+              attributions</span
+            ><span class="journal">bioRxiv · Preprint</span><span class="arrow" aria-hidden="true">↗</span></a
+          >
+          <div class="cross">
+            <a href="#archive">Full citations, abstracts and PDFs ↓</a
+            ><a
+              href="https://scholar.google.com/citations?user=q3KI3-0AAAAJ&amp;hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Ethan Pickering on Google Scholar ↗</a
+            >
+          </div>
+          <section class="archive" id="archive">
+            <div class="eyebrow">Publication archive</div>
+            <h2>Full publication list</h2>
+            <p>Research by <a href="people.html#ethan-pickering">Ethan Pickering</a> and collaborators.</p>
+            <nav class="years" aria-label="Publication year">
+              <a href="#year-2026">2026</a> <a href="#year-2025">2025</a> <a href="#year-2024">2024</a>
+              <a href="#year-2022">2022</a> <a href="#year-2021">2021</a> <a href="#year-2020">2020</a>
+              <a href="#year-2019">2019</a> <a href="#year-2018">2018</a> <a href="#year-2017">2017</a>
+              <a href="#year-2016">2016</a>
+            </nav>
+<section class="pub-year" id="year-2026">
   <h2>2026</h2>
+  <article class="pub-item pub-item-nofigure">
+    <div class="pub-meta" id="record-gbreed">
+      <h3>GBreed: a web application for intuitive, interactive and efficient genomic predictive breeding</h3>
+      <p class="pub-authors">S. Liang, J. P. Hamilton, K. M. Rasheed, E. M. Pickering, Z. Li</p>
+      <p class="pub-venue">Plant Methods (2026)</p>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1186/s13007-026-01621-7" target="_blank" rel="noreferrer">DOI</a>
+        <a href="gbreed.html">Lab summary</a>
+        <a href="https://gbreed.uga.edu/" target="_blank" rel="noreferrer">GBreed</a>
+      </div>
+      <details>
+        <summary>Abstract</summary>
+        <p><a href="https://doi.org/10.1186/s13007-026-01621-7" target="_blank" rel="noreferrer">Read the abstract at Plant Methods ↗</a></p>
+      </details>
+    </div>
+  </article>
+  <article class="pub-item pub-item-nofigure">
+    <div class="pub-meta" id="record-failure">
+      <h3>Federated failure learning for plant breeding</h3>
+      <p class="pub-authors">M. Yoosefzadeh-Najafabadi, V. Hoyos-Villegas, E. Pickering, S. C. Murray, S. A. Jackson</p>
+      <p class="pub-venue">Trends in Plant Science (2026)</p>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1016/j.tplants.2026.10.011" target="_blank" rel="noreferrer">DOI</a>
+        <a href="federated-learning.html">Lab summary</a>
+      </div>
+      <details>
+        <summary>Abstract</summary>
+        <p><a href="https://doi.org/10.1016/j.tplants.2026.10.011" target="_blank" rel="noreferrer">Read the abstract at Trends in Plant Science ↗</a></p>
+      </details>
+    </div>
+  </article>
+  <article class="pub-item pub-item-nofigure">
+    <div class="pub-meta" id="record-models">
+      <h3>Large language and foundation models in predictive plant breeding: Capabilities, evidence, and challenges</h3>
+      <p class="pub-authors">J. Han, A. Seo, C. A. Pham, M. V. Trinh, S. A. Jackson, E. Pickering, K. D. Kim</p>
+      <p class="pub-venue">Molecular Plant (2026)</p>
+      <div class="pub-links">
+        <a href="https://doi.org/10.1016/j.molp.2026.10.020" target="_blank" rel="noreferrer">DOI</a>
+        <a href="foundation-models.html">Lab summary</a>
+      </div>
+      <details>
+        <summary>Abstract</summary>
+        <p><a href="https://doi.org/10.1016/j.molp.2026.10.020" target="_blank" rel="noreferrer">Read the abstract at Molecular Plant ↗</a></p>
+      </details>
+    </div>
+  </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/kontolati2026binns.png" alt="Biology-informed neural networks for genomic prediction" data-zoomable data-full="images/pubpic/kontolati2026binns-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/kontolati2026binns.png" alt="Biology-informed neural networks for genomic prediction" data-zoomable data-full="images/pubpic/kontolati2026binns-full.png" tabindex="0" />
     </div>
-    <div class="pub-meta">
+    <div class="pub-meta" id="record-maize">
       <h3>Biology-informed neural networks learn nonlinear representations from omics data to improve genomic prediction and biological discovery</h3>
       <p class="pub-authors">K. Kontolati, R. J. Gladstone, I. W. Davis, E. M. Pickering</p>
       <p class="pub-venue">The Plant Journal, 127(3), e71076 (2026)</p>
       <div class="pub-links">
+        <a href="binns.html">Lab summary</a>
         <a href="papers/kontolati2026binns.pdf" target="_blank" rel="noreferrer">PDF</a>
         <a href="https://doi.org/10.1111/tpj.71076" target="_blank" rel="noreferrer">DOI</a>
         <a href="https://arxiv.org/abs/2510.14970" target="_blank" rel="noreferrer">arXiv</a>
@@ -67,13 +198,14 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/bucksch2026phenomics.png" alt="The Phenomics wheel of process interactions" data-zoomable data-full="images/pubpic/bucksch2026phenomics-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/bucksch2026phenomics.png" alt="The Phenomics wheel of process interactions" data-zoomable data-full="images/pubpic/bucksch2026phenomics-full.png" tabindex="0" />
     </div>
-    <div class="pub-meta">
+    <div class="pub-meta" id="record-phenomics">
       <h3>Plant Phenomics&mdash;the unrecognized rise of a scientific discipline</h3>
       <p class="pub-authors">A. Bucksch, Y. S. Chung, J. L. Clarke, S. Gerth, P. von Gillhaussen, W. Guo, et al. (incl. E. Pickering)</p>
       <p class="pub-venue">Trends in Plant Science (2026)</p>
       <div class="pub-links">
+        <a href="plant-phenomics.html">Lab summary</a>
         <a href="papers/bucksch2026phenomics.pdf" target="_blank" rel="noreferrer">PDF</a>
         <a href="https://doi.org/10.1016/j.tplants.2026.08.001" target="_blank" rel="noreferrer">DOI</a>
       </div>
@@ -96,13 +228,14 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/yao2026peagent.png" alt="The PEAgent framework for modeling plant single-cell chromatin accessibility" data-zoomable data-full="images/pubpic/yao2026peagent-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/yao2026peagent.png" alt="The PEAgent framework for modeling plant single-cell chromatin accessibility" data-zoomable data-full="images/pubpic/yao2026peagent-full.png" tabindex="0" />
     </div>
-    <div class="pub-meta">
+    <div class="pub-meta" id="record-chromatin">
       <h3>Sequence-based modeling of plant epigenomes reveals cell-type-specific cis-regulatory grammar</h3>
       <p class="pub-authors">J. Yao, J. Li, X. Zhang, X. Li, A. P. Marand, E. Pickering, R. J. Schmitz</p>
       <p class="pub-venue"><b>Preprint</b>, bioRxiv 2026.07.22.740070 (2026)</p>
       <div class="pub-links">
+        <a href="peagent.html">Lab summary</a>
         <a href="papers/yao2026peagent.pdf" target="_blank" rel="noreferrer">PDF</a>
         <a href="https://doi.org/10.64898/2026.07.22.740070" target="_blank" rel="noreferrer">bioRxiv</a>
       </div>
@@ -114,13 +247,14 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/farghadan2026cascade.png" alt="CASCADE converts cell-type-resolved sequence attributions into candidate regulatory elements" data-zoomable data-full="images/pubpic/farghadan2026cascade-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/farghadan2026cascade.png" alt="CASCADE converts cell-type-resolved sequence attributions into candidate regulatory elements" data-zoomable data-full="images/pubpic/farghadan2026cascade-full.png" tabindex="0" />
     </div>
-    <div class="pub-meta">
+    <div class="pub-meta" id="record-soy">
       <h3>CASCADE recovers promoter-associated regulatory motifs from cell-type-resolved DNA language-model attributions</h3>
       <p class="pub-authors">A. Farghadan, R. J. Schmitz, S. A. Jackson, E. Pickering</p>
       <p class="pub-venue"><b>Preprint</b>, bioRxiv 2026.07.16.738979 (2026)</p>
       <div class="pub-links">
+        <a href="cascade.html">Lab summary</a>
         <a href="papers/farghadan2026cascade.pdf" target="_blank" rel="noreferrer">PDF</a>
         <a href="https://doi.org/10.64898/2026.07.16.738979" target="_blank" rel="noreferrer">bioRxiv</a>
         <a href="https://github.com/CompAgLab/CASCADE" target="_blank" rel="noreferrer">Code</a>
@@ -132,11 +266,11 @@
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2025">
   <h2>2025</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/nekkanti2025bispectral.png" alt="Cross-bispectral modes showing Kelvin-Helmholtz wavepackets giving rise to streaky structures in a turbulent jet" data-zoomable data-full="images/pubpic/nekkanti2025bispectral-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/nekkanti2025bispectral.png" alt="Cross-bispectral modes showing Kelvin-Helmholtz wavepackets giving rise to streaky structures in a turbulent jet" data-zoomable data-full="images/pubpic/nekkanti2025bispectral-full.png" tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Bispectral decomposition and energy transfer in a turbulent jet</h3>
@@ -172,11 +306,11 @@
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2024">
   <h2>2024</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2022fomo.png" alt="Information FOMO: The unhealthy fear of missing out on information" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2022fomo.png" alt="Information FOMO: The unhealthy fear of missing out on information" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Information FOMO: The unhealthy fear of missing out on information. A method for removing misleading data for healthier models</h3>
@@ -196,7 +330,7 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/li2024jetmixing.png" alt="Jet configuration with the designed actuation, and the deep-learning-enhanced Bayesian optimization loop" data-zoomable data-full="images/pubpic/li2024jetmixing-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/li2024jetmixing.png" alt="Jet configuration with the designed actuation, and the deep-learning-enhanced Bayesian optimization loop" data-zoomable data-full="images/pubpic/li2024jetmixing-full.png" tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Jet mixing enhancement with Bayesian optimization, deep learning and persistent data topology</h3>
@@ -234,7 +368,7 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/maia2024flight.png" alt="Modal energy maps from SPOD and resolvent analysis, comparing a static jet with one in a flight stream" data-zoomable data-full="images/pubpic/maia2024flight-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/maia2024flight.png" alt="Modal energy maps from SPOD and resolvent analysis, comparing a static jet with one in a flight stream" data-zoomable data-full="images/pubpic/maia2024flight-full.png" tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>The effect of flight on a turbulent jet: coherent structure eduction and resolvent analysis</h3>
@@ -269,11 +403,11 @@
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2022">
   <h2>2022</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2022discovery.png" alt="Discovering and forecasting extreme events via active learning in neural operators" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2022discovery.png" alt="Discovering and forecasting extreme events via active learning in neural operators" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Discovering and forecasting extreme events via active learning in neural operators</h3>
@@ -293,7 +427,7 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2022structure.png" alt="Structure and Distribution Metric for Quantifying the Quality of Uncertainty-Assessing Gaussian Processes, Deep Neural Nets, and Deep Neural Operators for Regression" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2022structure.png" alt="Structure and Distribution Metric for Quantifying the Quality of Uncertainty-Assessing Gaussian Processes, Deep Neural Nets, and Deep Neural Operators for Regression" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Structure and Distribution Metric for Quantifying the Quality of Uncertainty-Assessing Gaussian Processes, Deep Neural Nets, and Deep Neural Operators for Regression</h3>
@@ -312,7 +446,7 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/towne2022efficient.png" alt="Efficient global resolvent analysis via the one-way Navier-Stokes equations" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/towne2022efficient.png" alt="Efficient global resolvent analysis via the one-way Navier-Stokes equations" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Efficient global resolvent analysis via the one-way Navier-Stokes equations</h3>
@@ -352,11 +486,11 @@
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2021">
   <h2>2021</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2021resolvent.png" alt="Resolvent-based modeling of turbulent jet noise" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2021resolvent.png" alt="Resolvent-based modeling of turbulent jet noise" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Resolvent-based modeling of turbulent jet noise</h3>
@@ -376,7 +510,7 @@
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2021thesis.png" alt="Resolvent modeling of turbulent jets" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2021thesis.png" alt="Resolvent modeling of turbulent jets" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Resolvent modeling of turbulent jets</h3>
@@ -398,7 +532,7 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2021optimal.png" alt="Optimal eddy viscosity for resolvent-based models of coherent structures in turbulent jets" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2021optimal.png" alt="Optimal eddy viscosity for resolvent-based models of coherent structures in turbulent jets" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Optimal eddy viscosity for resolvent-based models of coherent structures in turbulent jets</h3>
@@ -416,11 +550,11 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2020">
   <h2>2020</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2020lift.jpeg" alt="Lift-up, Kelvin–Helmholtz and Orr mechanisms in turbulent jets" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2020lift.jpeg" alt="Lift-up, Kelvin–Helmholtz and Orr mechanisms in turbulent jets" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Lift-up, Kelvin–Helmholtz and Orr mechanisms in turbulent jets</h3>
@@ -439,7 +573,7 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2020resolvent.png" alt="Resolvent-based jet noise models - a projection approach" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2020resolvent.png" alt="Resolvent-based jet noise models - a projection approach" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Resolvent-based jet noise models - a projection approach</h3>
@@ -457,11 +591,11 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2019">
   <h2>2019</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2019eddy.png" alt="Eddy viscosity for resolvent-based jet noise models" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2019eddy.png" alt="Eddy viscosity for resolvent-based jet noise models" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Eddy viscosity for resolvent-based jet noise models</h3>
@@ -480,7 +614,7 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/rigas2019streaks.png" alt="Streaks and coherent structures in jets from round and serrated nozzles" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/rigas2019streaks.png" alt="Streaks and coherent structures in jets from round and serrated nozzles" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Streaks and coherent structures in jets from round and serrated nozzles</h3>
@@ -499,7 +633,7 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
   </article>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/nogueira2019resolvent.png" alt="Resolvent-based analysis of streaks in turbulent jets" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/nogueira2019resolvent.png" alt="Resolvent-based analysis of streaks in turbulent jets" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Resolvent-based analysis of streaks in turbulent jets</h3>
@@ -517,11 +651,11 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2018">
   <h2>2018</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2018building.png" alt="Building electricity consumption - Data analytics of building operations with classical time series decomposition and case based subsetting" data-zoomable tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2018building.png" alt="Building electricity consumption - Data analytics of building operations with classical time series decomposition and case based subsetting" data-zoomable tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>Building electricity consumption - Data analytics of building operations with classical time series decomposition and case based subsetting</h3>
@@ -538,11 +672,11 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2017">
   <h2>2017</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2017cross.png" alt="Raw 15-minute-interval electricity consumption across all six commercial buildings studied" data-zoomable data-full="images/pubpic/pickering2017cross-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2017cross.png" alt="Raw 15-minute-interval electricity consumption across all six commercial buildings studied" data-zoomable data-full="images/pubpic/pickering2017cross-full.png" tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>A cross-sectional study of the temporal evolution of electricity consumption of six commercial buildings</h3>
@@ -560,11 +694,11 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
     </div>
   </article>
 </section>
-<section class="pub-year">
+<section class="pub-year" id="year-2016">
   <h2>2016</h2>
   <article class="pub-item">
     <div class="pub-image">
-      <img src="images/pubpic/pickering2016_MS.png" alt="The EDIFES engine: customer energy data ingested, analyzed, and turned into building efficiency diagnostics and conservation prognostics" data-zoomable data-full="images/pubpic/pickering2016_MS-full.png" tabindex="0" />
+      <img loading="lazy" src="images/pubpic/pickering2016_MS.png" alt="The EDIFES engine: customer energy data ingested, analyzed, and turned into building efficiency diagnostics and conservation prognostics" data-zoomable data-full="images/pubpic/pickering2016_MS-full.png" tabindex="0" />
     </div>
     <div class="pub-meta">
       <h3>EDIFES 0.4 - Scalable data analytics for commercial building virtual energy audits</h3>
@@ -581,8 +715,19 @@ Finally, we extend resolvent analysis to that of an acoustic analogy that relate
     </div>
   </article>
 </section>
+          </section>
+        </main>
+        <footer class="foot">
+          <div>
+            <strong>Computational Agriculture Lab</strong>Department of Crop and Soil Sciences<br />University of
+            Georgia · Athens, Georgia<br />College of Agricultural and Environmental Sciences
+          </div>
+          <div class="contact">
+            <a href="mailto:ethan.pickering@uga.edu">ethan.pickering@uga.edu</a
+            ><a href="join.html" class="minor route">Join the lab ↗</a>
+          </div>
+        </footer>
       </div>
-    </main>
-      <script src="lightbox.js" defer></script>
+    </div>
   </body>
 </html>

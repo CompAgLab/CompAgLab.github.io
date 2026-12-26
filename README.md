@@ -8,8 +8,11 @@ Plain static HTML served by GitHub Pages from `main`. **No Jekyll, no build
 step.** Edit the `.html` files directly; what is committed is what ships.
 
 ```
-index.html  research.html  people.html  publications.html
-styles.css              one stylesheet for all four pages
+index.html  research.html  people.html  publications.html  join.html
+genotype.html  phenotype.html  blueberry.html  croponet.html
+Seven individual 2026 publication pages
+styles.css  site.js  lightbox.js  croponet.js
+sitemap.xml  robots.txt  favicon.svg
 images/  videos/  papers/  files/
 scripts/                maintenance tooling
 .claude/skills/         how to edit each page (see below)
@@ -51,8 +54,8 @@ plain documentation.
 | `site-conventions` | repo layout, CSS grid traps, local tooling, deploy loop — **start here** |
 | `publications-page` | publication ingestion, DOI/arXiv sourcing, PDFs, graphical abstracts |
 | `people-page` | member cards, sections, roles and affiliates, headshots |
-| `home-page` | hero and background-video pattern |
-| `research-page` | research pillars and their placeholder artwork |
+| `home-page` | previous homepage and video references |
+| `research-page` | methods and artwork under Research |
 
 The remote must be SSH (`git@github.com:CompAgLab/CompAgLab.github.io.git`);
 HTTPS has no usable credential. Pages takes roughly 60–80 seconds to serve a push.

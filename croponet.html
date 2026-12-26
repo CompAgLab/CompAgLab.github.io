@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>CropONet and Georgia peanut fields | Computational Agriculture Lab at UGA</title>
+    <meta
+      name="description"
+      content="Explore how Olatunde Akanbi and the UGA team use CropONet, satellite observations and weather records to estimate daily canopy greenness in Georgia peanut fields."
+    />
+    <link rel="canonical" href="https://compaglab.github.io/croponet.html" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="CropONet and Georgia peanut fields | Computational Agriculture Lab at UGA" />
+    <meta
+      property="og:description"
+      content="Explore how Olatunde Akanbi and the UGA team use CropONet, satellite observations and weather records to estimate daily canopy greenness in Georgia peanut fields."
+    />
+    <meta property="og:url" content="https://compaglab.github.io/croponet.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://compaglab.github.io/images/hero/corn-sunset-poster.jpg" />
+    <script src="site.js" defer=""></script>
+    <script src="croponet.js" defer=""></script>
+    <script src="lightbox.js" defer=""></script>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="ca">
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="head">
+          <a href="index.html" class="brand route" aria-label="CompAgLab home">
+            <svg viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+              <path
+                d="M17 21C6 21 2 13 2 4c10 0 15 5 15 17ZM19 16C19 6 25 2 34 2c0 8-5 14-15 14ZM19 23c4-5 9-6 15-6-1 4-3 8-7 11Z"
+              ></path>
+              <path
+                d="M3 22q12 0 22 9M3 28q8 0 14 6M18 28V13"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+              ></path></svg
+            >CompAgLab
+          </a>
+          <nav id="primary" class="links" aria-label="Lab">
+            <a href="research.html" class="route" aria-current="true">Research</a
+            ><a href="people.html" class="route">People</a><a href="publications.html" class="route">Publications</a>
+          </nav>
+          <a href="join.html" class="join route">Join the lab <span class="arrow" aria-hidden="true">↗</span></a>
+          <button type="button" class="menu" aria-controls="primary" aria-expanded="false" aria-label="Menu">
+            <svg width="23" height="18" viewBox="0 0 23 18" aria-hidden="true">
+              <path d="M1 5h21M1 13h21" stroke="currentColor" stroke-width="1.7"></path>
+            </svg>
+          </button>
+        </header>
+        <main id="main" tabindex="-1" class="inner">
+          <a href="index.html" class="back route">← Home</a>
+          <section class="crophead">
+            <div>
+              <div class="eyebrow">Environment · Kilometers · CropONet</div>
+              <h1>How do peanut fields change between satellite passes?</h1>
+            </div>
+            <div>
+              <p>
+                Clouds can hide a field for days. We used CropONet to estimate canopy greenness between clear
+                satellite views of Georgia’s peanut fields during the 2024 growing season.
+              </p>
+              <a href="people.html#olatunde-akanbi" class="artist route"
+                ><img src="images/people/olatunde-akanbi.webp" alt="" /><span
+                  ><strong>Olatunde Akanbi ↗</strong><small>Incoming Postdoctoral Scholar</small></span
+                ></a
+              >
+            </div>
+          </section>
+          <section class="gallery" aria-label="CropONet in Georgia">
+            <div class="choices" role="group" aria-label="Choose a view" hidden="">
+              <button type="button" data-clip="0" aria-pressed="true" aria-controls="cropfilm">Georgia maps</button
+              ><button type="button" data-clip="1" aria-pressed="false" aria-controls="cropfilm">
+                Seasonal curves</button
+              ><button type="button" data-clip="2" aria-pressed="false" aria-controls="cropfilm">Field imagery</button
+              ><button type="button" data-clip="3" aria-pressed="false" aria-controls="cropfilm">
+                Field to state
+              </button>
+            </div>
+            <div id="cropfilm" class="film">
+              <video
+                muted=""
+                playsinline=""
+                preload="metadata"
+                aria-describedby="clip-caption"
+                id="movie"
+                aria-label="Three maps of Georgia compare Sentinel-2 observations, daily CropONet predictions and their differences in peanut fields during 2024."
+                poster="images/research/croponet-georgia-maps.jpg"
+                src="videos/croponet-georgia-maps.mp4"
+                controls=""
+              ></video>
+              <div class="playbar" hidden="">
+                <button type="button" id="play">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10L4 18Z"></path></svg>Play</button
+                ><input
+                  id="seek"
+                  type="range"
+                  min="0"
+                  max="1"
+                  step="0.01"
+                  value="0"
+                  aria-label="Animation position"
+                  aria-valuetext="0:00 of 0:00"
+                /><output id="timer" aria-live="off">0:00</output
+                ><button class="expand" type="button" id="expand" aria-label="Full screen">
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M1 7V1h6v2H3v4zm12-6h6v6h-2V3h-4zM1 13h2v4h4v2H1zm16 0h2v6h-6v-2h4z"></path></svg
+                  ><span class="wide-text">Full screen</span>
+                </button>
+              </div>
+            </div>
+            <div class="readmap" aria-live="polite">
+              <h2 id="clip-title">Where do predictions match observations?</h2>
+              <p id="clip-caption">
+                The left map shows the red-edge chlorophyll index from Sentinel-2. Gray marks missing observations.
+                The center map shows CropONet’s daily estimates. The right map shows where estimates fell below (blue)
+                or above (red) the satellite readings.
+              </p>
+            </div>
+            <noscript
+              ><p>More animations</p>
+              <a href="videos/croponet-seasonal-curves.mp4">Seasonal curves</a> ·
+              <a href="videos/croponet-field-imagery.mp4">Field imagery</a> ·
+              <a href="videos/croponet-field-to-state.mp4">Field to state</a></noscript
+            >
+          </section>
+          <details class="method">
+            <summary>How CropONet estimates canopy greenness</summary>
+            <p>
+              Sentinel-2 measures light reflected by the canopy. We use those measurements to calculate the red-edge
+              chlorophyll index (CIre), an indicator of canopy greenness.
+            </p>
+            <p>
+              CropONet combines weather records since planting with the day of interest, soil properties, crop
+              rotation and irrigation. The model learns from days with satellite observations and estimates the index
+              for each day of the growing season.
+            </p>
+            <figure>
+              <a
+                href="images/research/croponet-model.png"
+                aria-label="Enlarge CropONet diagram"
+                data-enlarge=""
+                class="route art-link"
+                ><img
+                  src="images/research/croponet-model.png"
+                  alt="CropONet combines daily weather, soil, rotation, irrigation and time since planting to predict the red-edge chlorophyll index for a Georgia peanut field."
+              /></a>
+              <figcaption>
+                <a href="images/research/croponet-model.png" class="zoom route" data-enlarge="">Enlarge figure ↗</a
+                >One part of the model reads the weather record. The other uses the day after planting and the field’s
+                soil and management history. Together they estimate the chlorophyll index on that day.
+              </figcaption>
+            </figure>
+          </details>
+          <section class="msg">
+            <h2>Could a satellite help us test the effect of a DNA edit?</h2>
+            <p>
+              Our goal is to predict how an edit would affect a crop across growing environments. The Georgia peanut
+              study estimates canopy greenness. We still need field trials to test how genetic changes affect that
+              signal and whether they improve yield.
+            </p>
+          </section>
+          <div class="cross">
+            <a href="research.html" class="minor route"
+              >All three scales <span class="arrow" aria-hidden="true">↗</span></a
+            ><a href="genotype.html" class="minor route"
+              >Next · CASCADE in soybean <span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </div>
+        </main>
+        <footer class="foot">
+          <div>
+            <strong>Computational Agriculture Lab</strong>Department of Crop and Soil Sciences<br />University of
+            Georgia · Athens, Georgia<br />College of Agricultural and Environmental Sciences
+          </div>
+          <div class="contact">
+            <a href="mailto:ethan.pickering@uga.edu">ethan.pickering@uga.edu</a
+            ><a href="join.html" class="minor route">Join the lab ↗</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
