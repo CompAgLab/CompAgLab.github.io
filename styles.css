@@ -1,3 +1,48 @@
+@font-face {
+  font-family: "Literata";
+  src: url("fonts/literata-latin-standard-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Literata";
+  src: url("fonts/literata-latin-standard-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("fonts/barlow-semi-condensed-latin-400-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("fonts/barlow-semi-condensed-latin-500-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("fonts/barlow-semi-condensed-latin-600-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --sans: "Barlow Semi Condensed", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Literata", Georgia, "Times New Roman", serif;
+}
+
 html {
   color-scheme: light dark;
   background: light-dark(#e7eae5, #0e1914);
@@ -19,13 +64,7 @@ body {
   --verm: light-dark(#ac1636, #ffa7ab);
   --rule: light-dark(#d7dcd3, #3a4e42);
   --pad: clamp(18px, 4.5cqw, 55px);
-  --serif: Georgia, "Times New Roman", serif;
-  font:
-    14px/1.45 -apple-system,
-    BlinkMacSystemFont,
-    "Helvetica Neue",
-    Arial,
-    sans-serif;
+  font: 400 15px/1.45 var(--sans);
   color: var(--ink);
   background: var(--base);
   border: 1px solid var(--rule);
@@ -78,12 +117,8 @@ body {
   align-items: center;
   gap: 9px;
   margin-right: auto;
-  font:
-    650 clamp(19px, 2.2cqw, 24px) / 1 -apple-system,
-    BlinkMacSystemFont,
-    Arial,
-    sans-serif;
-  letter-spacing: -0.055em;
+  font: 650 clamp(19px, 2.25cqw, 26px) / 1 var(--serif);
+  letter-spacing: -0.03em;
 }
 .ca .brand svg {
   width: 33px;
@@ -95,7 +130,7 @@ body {
   display: flex;
   gap: clamp(14px, 2.8cqw, 32px);
   font-weight: 500;
-  font-size: 14px;
+  font-size: 15px;
 }
 .ca .join,
 .ca .action {
@@ -107,7 +142,7 @@ body {
   gap: 15px;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   border-radius: 4px;
 }
@@ -136,9 +171,9 @@ body {
 }
 .ca .eyebrow {
   font-size: 11px;
-  font-weight: 650;
+  font-weight: 660;
   line-height: 1.4;
-  letter-spacing: 0.135em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   display: flex;
   align-items: center;
@@ -152,9 +187,7 @@ body {
   border-top: 2px solid currentColor;
 }
 .ca .headline {
-  font: 400 5.45cqw/1.025 var(--serif);
-  letter-spacing: -0.05em;
-  margin: 17px 0 15px;
+  font-family: var(--serif);
   text-wrap: balance;
 }
 .ca .summary {
@@ -173,7 +206,7 @@ body {
 }
 .ca .minor {
   font-weight: 550;
-  font-size: 14px;
+  font-size: 15px;
   display: inline-flex;
   align-items: center;
   gap: 9px;
@@ -218,8 +251,8 @@ body {
   margin-bottom: 16px;
 }
 .ca .subhead {
-  font: 400 clamp(25px, 3cqw, 32px) / 1.1 var(--serif);
-  letter-spacing: -0.04em;
+  font: 520 clamp(25px, 3cqw, 32px) / 1.1 var(--serif);
+  letter-spacing: -0.019em;
 }
 .ca .topics {
   display: grid;
@@ -257,8 +290,8 @@ body {
   fill: none;
 }
 .ca .question {
-  font: 400 clamp(19px, 2.28cqw, 25px) / 1.18 var(--serif);
-  letter-spacing: -0.025em;
+  font: 450 clamp(19px, 2.28cqw, 25px) / 1.18 var(--serif);
+  letter-spacing: -0.012em;
   text-wrap: pretty;
 }
 .ca .byline {
@@ -305,7 +338,7 @@ body {
   background: var(--base);
 }
 .ca .back {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--green);
   margin-bottom: 13px;
   font-weight: 600;
@@ -318,7 +351,7 @@ body {
   margin: 15px 0;
 }
 .ca .inner .ref {
-  font-size: 14px;
+  font-size: 15px;
   border-top: 1px solid var(--rule);
   padding-top: 16px;
   overflow-wrap: anywhere;
@@ -490,18 +523,22 @@ dialog button:focus-visible {
 }
 .ca .headline {
   margin: 16px 0 19px;
-  font-size: clamp(37px, 5.25cqw, 76px);
-  line-height: 1;
-  letter-spacing: -0.053em;
+  font-size: clamp(38px, 6.12cqw, 84px);
+  font-weight: 490;
+  line-height: 1.02;
+  letter-spacing: -0.029em;
 }
 .ca .summary {
   color: var(--ink);
   font-size: clamp(17px, 1.86cqw, 25px);
   line-height: 1.37;
-  font-weight: 510;
+  font-weight: 530;
   max-width: 40ch;
-  text-wrap: pretty;
+  text-wrap: balance;
   letter-spacing: -0.012em;
+}
+.ca .summary .edit {
+  white-space: nowrap;
 }
 .ca .aim {
   margin-top: 11px;
@@ -550,7 +587,7 @@ dialog button:focus-visible {
 .ca .topic .type {
   gap: 10px;
   line-height: 1.2;
-  font-size: clamp(15px, 1.55cqw, 21px);
+  font-size: clamp(15px, 1.5cqw, 20px);
   letter-spacing: -0.02em;
   flex-wrap: wrap;
 }
@@ -560,11 +597,7 @@ dialog button:focus-visible {
   stroke-width: 1.4;
 }
 .ca .type small {
-  font:
-    500 clamp(12px, 1.1cqw, 15px) -apple-system,
-    BlinkMacSystemFont,
-    Arial,
-    sans-serif;
+  font: 500 clamp(12px, 1.1cqw, 15px) / 1.25 var(--sans);
   letter-spacing: 0;
   color: var(--body);
   padding-left: 11px;
@@ -643,14 +676,14 @@ dialog button:focus-visible {
   min-height: 40px;
 }
 .ca .inner h1 {
-  font: 400 clamp(36px, 4.45cqw, 62px) / 1.07 var(--serif);
-  letter-spacing: -0.045em;
+  font: 490 clamp(36px, 4.45cqw, 62px) / 1.11 var(--serif);
+  letter-spacing: -0.026em;
   max-width: 25ch;
   text-wrap: balance;
   margin: 15px 0 22px;
 }
 .ca .inner h2 {
-  font: 400 clamp(25px, 2.6cqw, 36px) / 1.16 var(--serif);
+  font: 520 clamp(25px, 2.6cqw, 36px) / 1.16 var(--serif);
   letter-spacing: -0.03em;
   margin: 22px 0 10px;
   text-wrap: balance;
@@ -692,7 +725,7 @@ dialog button:focus-visible {
 .ca figcaption {
   margin-top: 9px;
   color: var(--body);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
 }
 .ca figcaption .zoom {
@@ -806,7 +839,7 @@ dialog button:focus-visible {
     padding: 28px var(--pad);
   }
   .ca .headline {
-    font-size: clamp(34px, 10.35cqw, 53px);
+    font-size: clamp(34px, 11.35cqw, 60px);
     margin: 14px 0 16px;
   }
   .ca .summary {
@@ -875,7 +908,7 @@ dialog button:focus-visible {
     font-size: 34px;
   }
   .ca .sectionbar h2 {
-    font-size: clamp(24px, 6.7cqw, 30px);
+    font-size: clamp(21px, 6.08cqw, 30px);
   }
   .ca .inner .linksrow {
     gap: 2px 16px;
@@ -887,7 +920,7 @@ dialog button:focus-visible {
 @container (min-width:686px) and (max-width:719px) {
   .ca .topic .type {
     gap: 6px;
-    font-size: 14px;
+    font-size: 15px;
   }
   .ca .topic .type svg {
     width: 23px;
@@ -1012,7 +1045,7 @@ dialog button:focus-visible {
   color: var(--ink);
 }
 .ca .playbar button {
-  font-size: 14px;
+  font-size: 15px;
   display: inline-flex;
   gap: 7px;
   align-items: center;
@@ -1094,7 +1127,7 @@ dialog button:focus-visible {
   }
   .ca .choices button {
     min-height: 44px;
-    font-size: 14px;
+    font-size: 15px;
   }
   .ca .choices button[aria-pressed="true"] {
     background: var(--paper);
@@ -1234,11 +1267,11 @@ dialog button:focus-visible {
   place-items: center;
   background: var(--paper);
   border: 1px solid var(--rule);
-  font: 400 clamp(23px, 3cqw, 40px) var(--serif);
+  font: 510 clamp(23px, 3cqw, 40px) var(--serif);
   color: var(--green);
 }
 .ca .person-card h3 {
-  font: 400 clamp(23px, 2.05cqw, 31px) / 1.1 var(--serif);
+  font: 510 clamp(23px, 2.05cqw, 31px) / 1.1 var(--serif);
   letter-spacing: -0.03em;
 }
 .ca .person-card p,
@@ -1250,13 +1283,13 @@ dialog button:focus-visible {
   color: var(--body);
 }
 .ca .person-card .person-role {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--green);
   margin: 6px 0;
 }
 .ca .person-card .minor {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--green);
   min-height: 28px;
 }
@@ -1346,8 +1379,8 @@ dialog button:focus-visible {
 }
 .ca .pub-item h3,
 .ca .pillar h3 {
-  font: 400 clamp(22px, 2.2cqw, 32px) / 1.17 var(--serif);
-  letter-spacing: -0.022em;
+  font: 460 clamp(22px, 2.2cqw, 32px) / 1.17 var(--serif);
+  letter-spacing: -0.012em;
   max-width: 65ch;
   text-wrap: pretty;
   overflow-wrap: anywhere;
@@ -1423,7 +1456,7 @@ dialog button:focus-visible {
   margin: 0 0 10px auto;
   border-radius: 4px;
   border: none;
-  font: 600 15px system-ui;
+  font: 600 15px var(--sans);
   cursor: pointer;
 }
 body:has(.lightbox[open]) {
@@ -1442,4 +1475,54 @@ body:has(.lightbox[open]) {
     --verm: #ac1636;
     --rule: #d7dcd3;
   }
+}
+/* Barlow for headings and navigation, Literata for reading. */
+.ca .brand,
+.ca .headline,
+.ca .inner h1,
+.ca .inner h2,
+.ca .subhead,
+.ca .person-card h3,
+.ca .foot strong {
+  font-family: var(--sans);
+  font-weight: 600;
+  letter-spacing: -0.016em;
+}
+.ca .brand {
+  font-size: clamp(20px, 2.35cqw, 27px);
+}
+.ca .summary,
+.ca .aim,
+.ca .inner p:not(.person-role, .pub-venue, .ref) {
+  font-family: var(--serif);
+  letter-spacing: -0.01em;
+  font-size: clamp(16px, 1.48cqw, 19px);
+  line-height: 1.55;
+}
+.ca .summary {
+  font-size: clamp(17px, 1.72cqw, 23px);
+  line-height: 1.36;
+  font-weight: 550;
+}
+.ca .topic .question {
+  font-size: clamp(20px, 1.98cqw, 27px);
+  line-height: 1.25;
+}
+.ca .inner .person-card p:not(.person-role) {
+  font-size: 15px;
+}
+.ca .type small {
+  font-size: clamp(14px, 1.2cqw, 16px);
+}
+.ca .eyebrow {
+  font-size: 13px;
+}
+.ca .links,
+.ca .minor {
+  font-size: 16px;
+}
+.ca .news .journal,
+.ca .news time,
+.ca .topic .byline {
+  font-size: clamp(15px, 1.4cqw, 17px);
 }
