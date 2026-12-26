@@ -37,6 +37,7 @@ SCHOLAR_PROFILE = "https://scholar.google.com/citations?user=q3KI3-0AAAAJ&hl=en&
 # conference papers, a building-energy article, and two JASA meeting abstracts.
 # Delete an entry here to make the script start reporting it again.
 EXCLUDED_DOIS = {
+    "10.1017/jfm.2026.12183",  # Jet noise, excluded by Ethan in December 2026
     "10.2514/6.2024-3414",   # Nonlinear Interactions in Non-Resonant, Homogeneous Turbulent Jets
     "10.2514/6.2024-3199",   # Resolvent Modeling of Subsonic Jet Noise
     "10.1080/17512549.2020.1730239",  # Data analytics applied to office building electricity

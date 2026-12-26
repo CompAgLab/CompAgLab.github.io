@@ -26,4 +26,27 @@
     if (event.relatedTarget && !header.contains(event.relatedTarget)) toggle(false);
   });
   header.classList.add("collapsible");
+
+  // Keep the calendar current between static site refreshes, even after a back navigation.
+  const calendar = document.querySelector("#conferences");
+  if (calendar) {
+    let timer;
+    function showUpcoming() {
+      clearTimeout(timer);
+      const now = Date.now();
+      let nextEnd = Infinity;
+      for (const event of calendar.querySelectorAll("[data-until]")) {
+        const until = Date.parse(event.dataset.until);
+        event.hidden = now >= until;
+        if (!event.hidden) nextEnd = Math.min(nextEnd, until);
+      }
+      calendar.hidden = nextEnd === Infinity;
+      if (!calendar.hidden) {
+        timer = setTimeout(showUpcoming, Math.min(nextEnd - now, 86400000));
+      }
+    }
+    showUpcoming();
+    window.addEventListener("pageshow", showUpcoming);
+    document.addEventListener("visibilitychange", showUpcoming);
+  }
 })();

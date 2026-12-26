@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ali-farghadan",
+    "name": "Ali Farghadan",
+    "group": "postdoc",
+    "role": "Postdoctoral Scholar",
+    "focus": "Gene regulation in soybean",
+    "photo": "ali-farghadan.jpg"
+  },
+  {
+    "id": "juan-pablo-munoz-diaz",
+    "name": "Juan Pablo Muñoz Díaz",
+    "group": "postdoc",
+    "role": "Postdoctoral Scholar",
+    "focus": "Biological models of crop growth",
+    "photo": "juan-pablo-munoz-diaz.webp"
+  },
+  {
+    "id": "roth-conrad",
+    "name": "Roth Conrad",
+    "group": "postdoc",
+    "role": "Postdoctoral Scholar · Affiliate",
+    "focus": "AI agents for plant bioinformatics",
+    "photo": "roth-conrad.jpg"
+  },
+  {
+    "id": "olatunde-akanbi",
+    "name": "Olatunde Akanbi",
+    "group": "postdoc",
+    "role": "Incoming Postdoctoral Scholar",
+    "focus": "Satellite observations and crop growth across environments",
+    "photo": "olatunde-akanbi.webp"
+  },
+  {
+    "id": "alejandra-quinones",
+    "name": "Alejandra Quinones",
+    "group": "postdoc",
+    "role": "Incoming Postdoctoral Scholar",
+    "focus": "How maize responds to heat, drought and nutrient stress",
+    "photo": "alejandra-quinones.png"
+  },
+  {
+    "id": "ashmita-upadhyay",
+    "name": "Ashmita Upadhyay",
+    "group": "graduate",
+    "role": "PhD Student · Affiliate",
+    "focus": "Plant form and genomic selection in blueberry and peanut",
+    "photo": "ashmita-upadhyay.jpg"
+  },
+  {
+    "id": "shiyu-he",
+    "name": "Shiyu He",
+    "group": "graduate",
+    "role": "Graduate Research Assistant",
+    "focus": "Predicting field phenotypes from raw DNA sequences with biology-informed neural networks",
+    "photo": "shiyu-he.png"
+  },
+  {
+    "id": "phong-nguyen",
+    "name": "Phong Nguyen",
+    "group": "undergraduate",
+    "role": "Undergraduate Researcher",
+    "focus": "Measuring peanut disease from images",
+    "photo": "phong-nguyen.jpg"
+  },
+  {
+    "id": "david-uzor",
+    "name": "David Uzor",
+    "group": "undergraduate",
+    "role": "Undergraduate Researcher",
+    "focus": "Early detection of drought stress",
+    "photo": "david-uzor.jpg"
+  }
+]

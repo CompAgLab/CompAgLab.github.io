@@ -1,0 +1,69 @@
+[
+  {
+    "id": "gbreed",
+    "date": "2026-12",
+    "doi": "10.1186/s13007-026-01621-7",
+    "title": "GBreed: a web application for intuitive, interactive and efficient genomic predictive breeding",
+    "authors": "S. Liang, J. P. Hamilton, K. M. Rasheed, E. M. Pickering, Z. Li",
+    "venue": "Plant Methods",
+    "summary": "gbreed.html",
+    "headline": "GBreed helps breeders compare potential crosses"
+  },
+  {
+    "id": "failure",
+    "date": "2026-11",
+    "doi": "10.1016/j.tplants.2026.10.011",
+    "title": "Federated failure learning for plant breeding",
+    "authors": "M. Yoosefzadeh-Najafabadi, V. Hoyos-Villegas, E. Pickering, S. C. Murray, S. A. Jackson",
+    "venue": "Trends in Plant Science",
+    "summary": "federated-learning.html",
+    "headline": "What can breeders learn from rejected lines?"
+  },
+  {
+    "id": "models",
+    "date": "2026-11",
+    "doi": "10.1016/j.molp.2026.10.020",
+    "title": "Large language and foundation models in predictive plant breeding: Capabilities, evidence, and challenges",
+    "authors": "J. Han, A. Seo, C. A. Pham, M. V. Trinh, S. A. Jackson, E. Pickering, K. D. Kim",
+    "venue": "Molecular Plant",
+    "summary": "foundation-models.html",
+    "headline": "Where does AI already help plant breeders?"
+  },
+  {
+    "id": "phenomics",
+    "date": "2026-09",
+    "doi": "10.1016/j.tplants.2026.08.001",
+    "title": "Plant Phenomics—the unrecognized rise of a scientific discipline",
+    "authors": "A. Bucksch, Y. S. Chung, J. L. Clarke, S. Gerth, P. von Gillhaussen, W. Guo, et al. (incl. E. Pickering)",
+    "venue": "Trends in Plant Science",
+    "summary": "plant-phenomics.html"
+  },
+  {
+    "id": "maize",
+    "date": "2026-08",
+    "doi": "10.1111/tpj.71076",
+    "title": "Biology-informed neural networks learn nonlinear representations from omics data to improve genomic prediction and biological discovery",
+    "authors": "K. Kontolati, R. J. Gladstone, I. W. Davis, E. M. Pickering",
+    "venue": "The Plant Journal",
+    "summary": "binns.html",
+    "issue": "127(3), e71076"
+  },
+  {
+    "id": "chromatin",
+    "date": "2026-07",
+    "doi": "10.64898/2026.07.22.740070",
+    "title": "Sequence-based modeling of plant epigenomes reveals cell-type-specific cis-regulatory grammar",
+    "authors": "J. Yao, J. Li, X. Zhang, X. Li, A. P. Marand, E. Pickering, R. J. Schmitz",
+    "venue": "bioRxiv",
+    "summary": "peagent.html"
+  },
+  {
+    "id": "soy",
+    "date": "2026-07",
+    "doi": "10.64898/2026.07.16.738979",
+    "title": "CASCADE recovers promoter-associated regulatory motifs from cell-type-resolved DNA language-model attributions",
+    "authors": "A. Farghadan, R. J. Schmitz, S. A. Jackson, E. Pickering",
+    "venue": "bioRxiv",
+    "summary": "cascade.html"
+  }
+]

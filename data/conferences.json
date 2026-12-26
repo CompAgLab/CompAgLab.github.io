@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pag-34",
+    "name": "PAG 34",
+    "topic": "Plant and Animal Genome Conference",
+    "location": "San Diego, CA",
+    "start": "2027-01-08",
+    "end": "2027-01-12",
+    "timezone": "America/Los_Angeles",
+    "url": "https://www.intlpag.org/PAG/"
+  },
+  {
+    "id": "world-agritech-2027",
+    "name": "World Agri-Tech",
+    "topic": "Innovation Summit on farm technology and investment",
+    "location": "San Francisco, CA",
+    "start": "2027-03-09",
+    "end": "2027-03-10",
+    "timezone": "America/Los_Angeles",
+    "url": "https://worldagritechusa.com/"
+  },
+  {
+    "id": "agbt-agriculture-2027",
+    "name": "AGBT Agriculture",
+    "topic": "Genomics and biotechnology in agriculture",
+    "location": "Miami, FL",
+    "start": "2027-04-04",
+    "end": "2027-04-07",
+    "timezone": "America/New_York",
+    "url": "https://www.agbt.org/agriculture"
+  },
+  {
+    "id": "crops-2027",
+    "name": "CROPS",
+    "topic": "Crop improvement through genomics, AI and breeding",
+    "location": "Huntsville, AL",
+    "start": "2027-06-07",
+    "end": "2027-06-10",
+    "timezone": "America/Chicago",
+    "url": "https://www.eventbrite.com/e/crops-2027-improving-agriculture-through-genomics-ai-and-breeding-registration-2006378902307"
+  }
+]

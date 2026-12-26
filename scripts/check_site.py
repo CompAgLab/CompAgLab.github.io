@@ -18,6 +18,7 @@ import os
 import re
 import sys
 from html.parser import HTMLParser
+from html import unescape, escape
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -142,7 +143,7 @@ def check_people():
             fail(f"people: missing .person-role for {name!r}")
         img = re.search(r'<img\b[^>]*?\bsrc="([^"]+)"', body)
         if not img:
-            initials = "".join(part[0] for part in name.split())
+            initials = escape("".join(part[0] for part in unescape(name).split()))
             if f'<span class="initials" aria-hidden="true">{initials}</span>' not in body:
                 fail(f"people: no photo or matching initials for {name!r}")
         elif not os.path.exists(img.group(1)):
@@ -153,10 +154,18 @@ def check_discovery():
     """Every page has one preferred address reachable from a regular HTML link."""
     urls = set()
     links = {}
+    anchors = {}
+    references = []
     for page in PAGES:
         html = Path(page).read_text(encoding="utf-8")
         url = ORIGIN + ("" if page == "index.html" else page)
         urls.add(url)
+        ids = re.findall(r'\sid="([^"]+)"', html)
+        anchors[page] = set(ids)
+        if len(ids) != len(anchors[page]):
+            fail(f"{page}: duplicate IDs can break direct links")
+        for dest, anchor in re.findall(r'href="([a-z0-9-]+\.html)?#([^"]+)"', html):
+            references.append((page, dest or page, anchor))
         if re.findall(r'<link rel="canonical" href="([^"]+)"', html) != [url]:
             fail(f"{page}: expected canonical URL {url}")
         links[page] = set(re.findall(r'<a\s[^>]*href="([a-z0-9-]+\.html)(?:#[^"]+)?"', html))
@@ -168,6 +177,9 @@ def check_discovery():
         pending.update(links.get(page, set()) - seen)
     if set(PAGES) - seen:
         fail(f"unreachable from index.html: {sorted(set(PAGES) - seen)}")
+    for page, dest, anchor in references:
+        if anchor not in anchors.get(dest, set()):
+            fail(f"{page}: missing target {dest}#{anchor}")
 
     sitemap = ElementTree.parse("sitemap.xml")
     locations = [node.text for node in sitemap.findall("{*}url/{*}loc")]

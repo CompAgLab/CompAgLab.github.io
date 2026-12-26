@@ -44,8 +44,8 @@
 }
 
 html {
-  color-scheme: light dark;
-  background: light-dark(#e7eae5, #0e1914);
+  color-scheme: only light;
+  background: #e7eae5;
 }
 body {
   margin: 0 auto;
@@ -56,13 +56,13 @@ body {
   --maize: url("images/hero/corn-sunset-poster.jpg");
 }
 .ca {
-  --paper: light-dark(#f7f6ef, #17251e);
-  --base: light-dark(#fffefa, #111e17);
-  --ink: light-dark(#132e23, #f9f4e9);
-  --body: light-dark(#415349, #c5d4cc);
-  --green: light-dark(#19573b, #b8d6aa);
-  --verm: light-dark(#ac1636, #ffa7ab);
-  --rule: light-dark(#d7dcd3, #3a4e42);
+  --paper: #f7f6ef;
+  --base: #fffefa;
+  --ink: #132e23;
+  --body: #415349;
+  --green: #19573b;
+  --verm: #ac1636;
+  --rule: #d7dcd3;
   --pad: clamp(18px, 4.5cqw, 55px);
   font: 400 15px/1.45 var(--sans);
   color: var(--ink);
@@ -495,7 +495,7 @@ body {
 }
 .ca :is(button, a, summary):focus-visible,
 dialog button:focus-visible {
-  outline: 3px solid light-dark(#837612, #f8db71);
+  outline: 3px solid #837612;
   outline-offset: 4px;
 }
 .ca .field a:focus-visible {
@@ -517,8 +517,16 @@ dialog button:focus-visible {
 .ca .feature {
   grid-template-columns: 52% 48%;
 }
+.ca .college {
+  width: min(100%, clamp(205px, 21cqw, 262px));
+}
+.ca .college img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 .ca .intro {
-  padding-block: clamp(27px, 3.7cqw, 52px);
+  padding-block: clamp(24px, 2.6cqw, 37px) clamp(27px, 3.5cqw, 49px);
   padding-right: 3.1cqw;
 }
 .ca .headline {
@@ -562,12 +570,21 @@ dialog button:focus-visible {
 .ca .section {
   padding-block: clamp(24px, 3.1cqw, 45px);
 }
+.ca .sectionbar .minor {
+  flex-shrink: 0;
+}
 .ca .sectionbar {
   margin-bottom: 19px;
 }
 .ca .subhead {
   font-size: clamp(26px, 3.05cqw, 42px);
+  max-width: 19em;
   text-wrap: balance;
+}
+.ca .news .question,
+.ca .news .journal,
+.ca .person-card h3 {
+  overflow-wrap: anywhere;
 }
 .ca .topics {
   gap: 3cqw;
@@ -640,6 +657,72 @@ dialog button:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
+}
+.ca .meetings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(22%, 1fr));
+  gap: 24px 2.6cqw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ca .meeting {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  gap: 6px 12px;
+  border-top: 1px solid var(--rule);
+  padding-top: 16px;
+  height: 100%;
+  font-size: clamp(16px, 1.42cqw, 18px);
+}
+.ca .meeting-date,
+.ca .meeting .arrow {
+  font-weight: 600;
+  color: var(--verm);
+}
+.ca .meeting strong,
+.ca .meeting-place,
+.ca .meeting-topic {
+  grid-column: 1 / -1;
+}
+.ca .meeting strong {
+  margin-top: 4px;
+  font: 530 clamp(19px, 1.8cqw, 25px) / 1.25 var(--serif);
+  letter-spacing: -0.02em;
+}
+.ca .meeting-place {
+  font-weight: 600;
+  color: var(--green);
+}
+.ca .meeting-topic {
+  color: var(--body);
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+.ca .meeting:hover {
+  text-decoration: none;
+  border-color: var(--green);
+}
+.ca .meeting:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@container (max-width: 980px) {
+  .ca .meetings {
+    grid-template-columns: repeat(auto-fit, minmax(44%, 1fr));
+    column-gap: 5cqw;
+  }
+}
+@container (max-width: 560px) {
+  .ca .meetings {
+    grid-template-columns: 1fr;
+    row-gap: 16px;
+  }
+  .ca .meeting {
+    padding-top: 13px;
+    row-gap: 4px;
+  }
 }
 .ca .foot {
   padding: 26px var(--pad);
@@ -1461,20 +1544,6 @@ dialog button:focus-visible {
 }
 body:has(.lightbox[open]) {
   overflow: hidden;
-}
-@supports not (color: light-dark(black, white)) {
-  html {
-    background: #e7eae5;
-  }
-  .ca {
-    --paper: #f7f6ef;
-    --base: #fffefa;
-    --ink: #132e23;
-    --body: #415349;
-    --green: #19573b;
-    --verm: #ac1636;
-    --rule: #d7dcd3;
-  }
 }
 /* Barlow for headings and navigation, Literata for reading. */
 .ca .brand,

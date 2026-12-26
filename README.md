@@ -4,8 +4,14 @@ The Computational Agriculture Lab's website — <https://compaglab.github.io>
 
 **New here? Read [`START_HERE.md`](START_HERE.md) first.**
 
-Plain static HTML served by GitHub Pages from `main`. **No Jekyll, no build
-step.** Edit the `.html` files directly; what is committed is what ships.
+GitHub Pages serves static HTML from `main`. The deployed site needs no build.
+
+## Refresh the website
+
+Ask Codex to **refresh CompAgLab**, or run `python3 -B scripts/update_site.py`
+to preview changes. Add `--apply` to update the working copy. See the
+[refresh guide](UPDATE.md) for adding a new member, importing a DOI, linking
+a journal article to its preprint and reviewing the local draft.
 
 ```
 index.html  research.html  people.html  publications.html  join.html
@@ -15,12 +21,17 @@ styles.css  site.js  lightbox.js  croponet.js
 sitemap.xml  robots.txt  favicon.svg
 images/  videos/  papers/  files/
 scripts/                maintenance tooling
+data/                   public roster, upcoming conferences and publications since 2026
 .claude/skills/         how to edit each page (see below)
 ```
 
-## Before you push
+## Checking a local draft
+
+Pushing to `main` publishes the website. Follow the [release instructions](AGENTS.md).
 
 ```bash
+python3 -B scripts/update_site.py --check
+python3 -B scripts/test_update_site.py
 python3 scripts/check_site.py     # tag balance, dead local links, page invariants
 ```
 
@@ -36,9 +47,9 @@ record knows about.
 
 ```bash
 python3 scripts/fetch_abstract.py --html <doi>   # abstract, cleaned and wrapped
-``` Google Scholar blocks automated access to its profile pages,
-so this uses OpenAlex as the automated stand-in — the Scholar profile itself
-stays a manual check.
+```
+
+Compare against the Google Scholar profile manually for gaps in the public indexes.
 
 Deliberately deferred work — content pulled for now, and what would bring it
 back — is tracked in [`DEFERRED.md`](DEFERRED.md).
@@ -57,5 +68,4 @@ plain documentation.
 | `home-page` | previous homepage and video references |
 | `research-page` | methods and artwork under Research |
 
-The remote must be SSH (`git@github.com:CompAgLab/CompAgLab.github.io.git`);
-HTTPS has no usable credential. Pages takes roughly 60–80 seconds to serve a push.
+Use the SSH remote `git@github.com:CompAgLab/CompAgLab.github.io.git`.

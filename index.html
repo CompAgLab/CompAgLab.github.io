@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="only light" />
     <title>Computational Agriculture Lab at UGA | Ethan Pickering</title>
     <meta
       name="description"
@@ -95,7 +95,10 @@
           <div class="front" id="home">
             <div class="feature">
               <div class="intro">
-                <div class="eyebrow">University of Georgia</div>
+                <a class="college" href="https://www.caes.uga.edu/">
+                  <img src="images/brand/uga-caes.png" width="1920" height="757"
+                    alt="University of Georgia College of Agricultural and Environmental Sciences" />
+                </a>
                 <h1 class="headline">Computational<br />Agriculture Lab</h1>
                 <p class="summary">
                   Can we predict how a single <span class="edit">base-pair edit</span> will change a crop’s performance across fields and
@@ -122,7 +125,7 @@
 
             <section class="section" aria-label="Research by scale">
               <div class="sectionbar">
-                <h2 class="subhead">AI from nanometers to kilometers</h2>
+                <h2 class="subhead">Building AI for Ag across the scales: from nanometer to kilometer</h2>
                 <a href="research.html" class="minor route"
                   >How the scales connect <span class="arrow" aria-hidden="true">→</span></a
                 >
@@ -135,7 +138,7 @@
                         d="M7 2c0 14 18 14 18 28M25 2C25 16 7 16 7 30M7.6 6h16.8M10 10h12M10 22h12M7.6 26h16.8"
                       ></path>
                       <path d="M8 6h7" stroke="var(--verm)" stroke-width="2.7"></path></svg
-                    >Genotype <small>Nanometers</small></span
+                    >Genotype <small>Nanometer</small></span
                   >
                   <span class="question">Which DNA changes could alter gene activity in a particular cell type?</span>
                   <span class="byline"
@@ -149,7 +152,7 @@
                         d="M15 29c.5-8 2-12 0-18M15 23C8 23 3 18 3 12c7 0 12 4 12 11ZM16 25c2-7 6-10 13-10-1 6-6 10-13 10ZM15 13Q7 12 8 3l5 3 2-4 3 4 4-3c0 6-2 9-7 10ZM10 29h10"
                       ></path>
                       <path stroke="var(--verm)" d="M15 10V7"></path></svg
-                    >Phenotype <small>Meters</small></span
+                    >Phenotype <small>Meter</small></span
                   >
                   <span class="question">How can gene activity help us predict crop traits from DNA?</span>
                   <span class="byline"
@@ -163,7 +166,7 @@
                         d="m2 17 13-7 15 7-14 11ZM8 21l14-8M13 25l13-10M2 17l9 1M15 10l4 4M18 22l6-1M4 10a4 4 0 0 1 8-2M3 4l1 1m5-3v1m5 1-1 1"
                       ></path>
                       <path d="m21 20 3.5-2.6 2.1 1.3-3.5 2.5z" fill="var(--verm)" stroke="none"></path></svg
-                    >Environment <small>Kilometers</small></span
+                    >Environment <small>Kilometer</small></span
                   >
                   <span class="question">How does crop growth vary across fields and seasons?</span>
                   <span class="byline"
@@ -177,23 +180,74 @@
               <div class="sectionbar">
                 <h2 class="subhead">New publications</h2>
                 <a href="publications.html" class="minor route"
-                  >All 2026 papers <span class="arrow" aria-hidden="true">→</span></a
+                  >All publications <span class="arrow" aria-hidden="true">→</span></a
                 >
               </div>
               <div class="latest">
-                <a href="gbreed.html" class="news route"
-                  ><time>Dec 2026</time><span class="question">GBreed helps breeders compare potential crosses</span
-                  ><span class="journal">Plant Methods</span><span class="arrow" aria-hidden="true">↗</span></a
-                ><a href="federated-learning.html" class="news route"
-                  ><time>Nov 2026</time><span class="question">What can breeders learn from rejected lines?</span
-                  ><span class="journal">Trends in Plant Science</span
-                  ><span class="arrow" aria-hidden="true">↗</span></a
-                ><a href="foundation-models.html" class="news route"
-                  ><time>Nov 2026</time><span class="question">Where does AI already help plant breeders?</span
-                  ><span class="journal">Molecular Plant</span><span class="arrow" aria-hidden="true">↗</span></a
-                >
+                <!-- begin latest -->
+                <a href="gbreed.html" class="news route">
+                  <time datetime="2026-12">Dec 2026</time><span class="question">GBreed helps breeders compare potential crosses</span>
+                  <span class="journal">Plant Methods</span><span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="federated-learning.html" class="news route">
+                  <time datetime="2026-11">Nov 2026</time><span class="question">What can breeders learn from rejected lines?</span>
+                  <span class="journal">Trends in Plant Science</span><span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="foundation-models.html" class="news route">
+                  <time datetime="2026-11">Nov 2026</time><span class="question">Where does AI already help plant breeders?</span>
+                  <span class="journal">Molecular Plant</span><span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <!-- end latest -->
               </div>
             </section>
+            <!-- begin conferences -->
+            <section class="section" id="conferences" aria-labelledby="meetings-heading">
+              <div class="sectionbar">
+                <h2 class="subhead" id="meetings-heading">Meet us at upcoming conferences</h2>
+                <a href="mailto:ethan.pickering@uga.edu" class="minor route">
+                  Email the lab <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <ul class="meetings">
+                <li id="pag-34" data-until="2027-01-13T00:00:00-08:00">
+                  <a class="meeting route" href="https://www.intlpag.org/PAG/">
+                    <span class="meeting-date">Jan 8–12, 2027</span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                    <strong>PAG 34</strong>
+                    <span class="meeting-place">San Diego, CA</span>
+                    <span class="meeting-topic">Plant and Animal Genome Conference</span>
+                  </a>
+                </li>
+                <li id="world-agritech-2027" data-until="2027-03-11T00:00:00-08:00">
+                  <a class="meeting route" href="https://worldagritechusa.com/">
+                    <span class="meeting-date">Mar 9–10, 2027</span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                    <strong>World Agri-Tech</strong>
+                    <span class="meeting-place">San Francisco, CA</span>
+                    <span class="meeting-topic">Innovation Summit on farm technology and investment</span>
+                  </a>
+                </li>
+                <li id="agbt-agriculture-2027" data-until="2027-04-08T00:00:00-04:00">
+                  <a class="meeting route" href="https://www.agbt.org/agriculture">
+                    <span class="meeting-date">Apr 4–7, 2027</span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                    <strong>AGBT Agriculture</strong>
+                    <span class="meeting-place">Miami, FL</span>
+                    <span class="meeting-topic">Genomics and biotechnology in agriculture</span>
+                  </a>
+                </li>
+                <li id="crops-2027" data-until="2027-06-11T00:00:00-05:00">
+                  <a class="meeting route" href="https://www.eventbrite.com/e/crops-2027-improving-agriculture-through-genomics-ai-and-breeding-registration-2006378902307">
+                    <span class="meeting-date">Jun 7–10, 2027</span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                    <strong>CROPS</strong>
+                    <span class="meeting-place">Huntsville, AL</span>
+                    <span class="meeting-topic">Crop improvement through genomics, AI and breeding</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+            <!-- end conferences -->
           </div>
         </main>
         <footer class="foot">
